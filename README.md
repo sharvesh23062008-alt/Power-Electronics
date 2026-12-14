@@ -1,128 +1,184 @@
-# Power Electronics Laboratory Experiments Repository
+
+# Experiment 4: Half-Wave and Full-Wave Rectifiers and Zener Diode Voltage Regulator
+
+## Aim:
+1. To construct and study the characteristics of half-wave and full-wave rectifiers with and without filters.
+2. To calculate the ripple factor and rectification efficiency of half-wave and full-wave rectifiers.
+3. To implement a voltage regulator using a Zener diode for variable load conditions and verify its voltage regulation.
+
+## Apparatus Required:
+
+| Sl. No. | Apparatus | Specification | Quantity |
+|---|---|---|---|
+| 1 | Regulated Power Supply | (0-30)V | 1 no. |
+| 2 | Step-down Transformer | As per circuit requirement | 1 no. |
+| 3 | Diodes | 1N4007 | 4 nos. |
+| 4 | Zener Diode | As per circuit requirement | 1 no. |
+| 5 | Resistors | As per circuit diagram | Few |
+| 6 | Capacitors | As per circuit diagram | Few |
+| 7 | Ammeter | Suitable range | 1 no. |
+| 8 | Voltmeter | Suitable range | 1 no. |
+| 9 | CRO / DSO | Suitable range | 1 no. |
+| 10 | Breadboard | - | 1 no. |
+| 11 | Connecting Wires | - | Few |
+
+## Procedure:
+
+### A. Half-Wave Rectifier Without Filter
+
+1. Connect the circuit as per the half-wave rectifier circuit diagram without a filter capacitor.
+2. Switch ON the AC supply and apply the required input voltage.
+3. Observe the input and output waveforms using CRO/DSO.
+4. Measure the DC output voltage and load current.
+5. Calculate the ripple factor and rectification efficiency.
+6. Record the observed values in the tabular column.
+
+### B. Half-Wave Rectifier With Filter
+
+1. Connect a capacitor across the load resistor as shown in the circuit diagram.
+2. Switch ON the supply and apply the required input voltage.
+3. Observe the output waveform using CRO/DSO.
+4. Measure the DC output voltage and ripple voltage.
+5. Calculate the ripple factor and efficiency.
+6. Compare the results with the rectifier without a filter.
+
+### C. Full-Wave Rectifier Without Filter
+
+1. Connect the full-wave rectifier circuit using the required diodes.
+2. Switch ON the AC supply and apply the required input voltage.
+3. Observe the output waveform using CRO/DSO.
+4. Measure the DC output voltage and load current.
+5. Calculate the ripple factor and rectification efficiency.
+6. Record the measured values.
+
+### D. Full-Wave Rectifier With Filter
+
+1. Connect a capacitor across the load resistor.
+2. Switch ON the supply and apply the required input voltage.
+3. Observe the filtered output waveform using CRO/DSO.
+4. Measure the DC output voltage and ripple voltage.
+5. Calculate the ripple factor and rectification efficiency.
+6. Compare the results with the rectifier without a filter.
+
+### E. Zener Diode Voltage Regulator for Variable Load
+
+1. Connect the Zener diode voltage regulator circuit as per the circuit diagram.
+2. Connect the Zener diode in reverse bias across the load resistor.
+3. Switch ON the DC power supply and apply the required input voltage.
+4. Measure the output voltage across the load resistor.
+5. Vary the load resistance gradually and record the corresponding output voltage and load current.
+6. Observe the voltage regulation characteristics under different load conditions.
+7. Verify that the output voltage remains approximately constant within the Zener diode's regulation range.
+
+## Formula Used:
+
+### 1. Ripple Factor
+
+Ripple factor is the ratio of the RMS value of the AC component to the DC component of the rectifier output.
+
+\[
+r = \frac{V_{AC(rms)}}{V_{DC}}
+\]
+
+### 2. Rectification Efficiency
+
+\[
+\eta = \frac{P_{DC}}{P_{AC}}\times 100
+\]
+
+Where,
+
+\[
+P_{DC}=V_{DC}\times I_{DC}
+\]
+
+\[
+P_{AC}=V_{AC(rms)}\times I_{AC(rms)}
+\]
+
+### 3. Theoretical Ripple Factor
+
+| Rectifier | Without Filter |
+|---|---|
+| Half-Wave Rectifier | 1.21 |
+| Full-Wave Rectifier | 0.482 |
+
+For capacitor filter circuits, approximate ripple factors are:
+
+**Half-Wave Rectifier:**
+
+\[
+r \approx \frac{1}{2\sqrt{3}fR_LC}
+\]
+
+**Full-Wave Rectifier:**
+
+\[
+r \approx \frac{1}{4\sqrt{3}fR_LC}
+\]
+
+Where,
+
+- \(f\) = Supply frequency
+- \(R_L\) = Load resistance
+- \(C\) = Filter capacitance
+
+### 4. Theoretical Rectification Efficiency
+
+| Rectifier | Maximum Efficiency |
+|---|---|
+| Half-Wave Rectifier | 40.6% |
+| Full-Wave Rectifier | 81.2% |
+
+### 5. Zener Diode Voltage Regulation
+
+\[
+V_{out}\approx V_Z
+\]
+
+\[
+I_L=\frac{V_{out}}{R_L}
+\]
+
+\[
+I_S=\frac{V_{in}-V_Z}{R_S}
+\]
+
+\[
+I_Z=I_S-I_L
+\]
+
+Where,
+
+- \(V_Z\) = Zener breakdown voltage
+- \(V_{in}\) = Input voltage
+- \(V_{out}\) = Output voltage
+- \(R_S\) = Series resistance
+- \(R_L\) = Load resistance
+- \(I_Z\) = Zener current
+- \(I_L\) = Load current
 
 
-## 📋 Project Overview
-Power electronics focuses on converting, controlling, and conditioning electrical power (AC ↔ DC, voltage/current regulation) using semiconductor devices (thyristors, MOSFETs, IGBTs). 
 
-This repository accompanies a standard power electronics lab curriculum, covering core topologies like:
-- Rectifiers (uncontrolled/controlled AC → DC)
-- AC Voltage Controllers
-- Cycloconverters (AC → lower-frequency AC)
-- DC-DC Converters (Buck/Boost/Buck-Boost)
-- Inverters (DC → AC, with/without PWM)
+## Simulation and results:
+## Half wave rectifier 
+Circuit Diagram 
+<img width="462" height="320" alt="Screenshot 2026-12-11 071112" src="https://github.com/user-attachments/assets/5c626466-eda0-4e5f-9e28-6c9e72570d68" />
+Input 
+<img width="1906" height="390" alt="Screenshot 2026-12-11 071103" src="https://github.com/user-attachments/assets/41aac5c4-3a43-4466-998f-8877e513452b" />
+Output
+<img width="1915" height="405" alt="image" src="https://github.com/user-attachments/assets/a089d4ce-a3f3-4450-8e2e-cd4be85d497b" />
 
+## Full wave rectifier
+Circuit Diagram
+<img width="1542" height="707" alt="Screenshot 2026-12-12 065518" src="https://github.com/user-attachments/assets/8e9dcfbe-560b-4b00-8c42-f43d53fb730f" />
+Input 
+<img width="1895" height="386" alt="Screenshot 2026-12-12 065652" src="https://github.com/user-attachments/assets/870bf1c2-4c63-493a-850f-beaf56cc1e89" />
+Output 
+<img width="1903" height="417" alt="Screenshot 2026-12-12 065711" src="https://github.com/user-attachments/assets/07a00f56-bbd3-4c27-8848-ffc1bf99b911" />
 
+## Result:
 
-## 🧪 Experiment List (Lab Curriculum)
-The experiments are organized by topology type, with clear learning outcomes for each category. Key terms (e.g., *SCR*, *PWM*, *RL Load*) are explained for new learners.
+The half-wave and full-wave rectifier circuits were constructed and studied with and without filter capacitors. The output waveforms were observed, and the ripple factor and rectification efficiency were calculated. It was observed that the full-wave rectifier provides better rectification efficiency and lower ripple compared to the half-wave rectifier. The filter capacitor reduces the ripple content and produces a smoother DC output.
 
-
-### Core Experiment Categories
-| Category                  | Experiments (S/N) | Key Focus                                                                 |
-|---------------------------|-------------------|---------------------------------------------------------------------------|
-| **Thyristor Characteristics** | 1                 | Characterize a **Silicon Controlled Rectifier (SCR)** (a power thyristor) via its Voltage-Current (V-I) curve. |
-| **Rectifiers (AC → DC)**  | 2–7               | Test uncontrolled/controlled rectifiers (single/three-phase) with **resistive (R)** and **inductive-resistive (RL)** loads (e.g., motor windings). |
-| **AC Voltage Controllers** | 8–9, 12           | Control AC voltage using phase control and **Pulse-Width Modulation (PWM)** (a method to adjust voltage via pulse width variation). |
-| **Cycloconverters (AC → AC)** | 10–11             | Convert AC power to lower-frequency AC (used for slow-speed AC motors).  |
-| **DC-DC Converters**      | 13–15             | Design and test step-down (Buck), step-up (Boost), and bidirectional (Buck-Boost) DC voltage regulators. |
-| **Inverters (DC → AC)**   | 16–18             | Convert DC to AC (single/three-phase) with/without PWM for precise voltage control. |
-
-List of Experiments
-The following is a curated list of 18 experiments, each with a brief description. Detailed reports, code, and simulations (if applicable) are available in the respective folders (e.g., exp1/, exp2/, etc.).
-
-1. V-I Characteristics Curve of SCR
-Study the voltage-current characteristics of a Silicon-Controlled Rectifier (SCR), including forward and reverse blocking modes, holding current, and latching current.
-
-2. Single-phase Half-Wave Rectifier with R and RL Loads
-Analyze a half-wave rectifier circuit using a diode, observing output waveforms, average voltage, and ripple for resistive (R) and inductive (RL) loads.
-
-3. Three-phase Bridge Rectifier with R and RL Loads
-Implement a three-phase full-wave bridge rectifier and evaluate its performance with resistive and inductive loads, focusing on DC output and harmonic content.
-
-4. Single-phase Half-Wave Controlled Rectifier with R and RL Loads
-Use an SCR for controlled rectification, varying firing angles to control output voltage and study effects on R and RL loads.
-
-5. Single-phase Full-Converter with R and RL Loads
-Design a full-wave controlled rectifier (bridge configuration) and analyze power factor, efficiency, and output regulation.
-
-6. Three-phase Half-Wave Converter with R and RL Loads
-Simulate a three-phase half-wave converter, measuring phase control and load response for resistive and inductive loads.
-
-7. Three-phase Full-Converter with R and RL Loads
-Explore a three-phase full-wave converter, including firing sequence and output smoothing for various loads.
-
-8. Single-phase AC Voltage Controller
-Implement an AC voltage regulator using back-to-back SCRs or triacs, controlling RMS output voltage for lighting or heating applications.
-
-9. Three-phase Full-Wave AC Voltage Controller
-Extend the single-phase controller to three phases, analyzing phase control and power delivery to balanced loads.
-
-10. Single-phase Cycloconverter
-Convert AC input frequency to a lower output frequency using SCRs, suitable for variable-speed drives.
-
-11. Three-phase Cycloconverter
-Design a three-phase version for higher power applications, focusing on waveform synthesis and frequency control.
-
-12. AC Voltage Controller with PWM Control
-Use Pulse Width Modulation to enhance control precision in AC voltage regulation, reducing harmonics.
-
-13. Design of a Buck Regulator
-Build and simulate a step-down DC-DC converter (buck topology) for voltage regulation, including duty cycle calculations.
-
-14. Design of a Boost Regulator
-Implement a step-up DC-DC converter (boost topology), analyzing energy storage in inductors and output stability.
-
-15. Design of Buck Boost Regulator
-
- 
-17. Single-phase Full-Bridge Inverter
-Convert DC to AC using a full-bridge inverter, generating square or sinusoidal waveforms for UPS or motor drive applications.
-
-18. Single-phase Full-Bridge Inverter with PWM Control
-Enhance the inverter with PWM for better harmonic reduction and variable frequency output.
-
-19. Three-phase Inverter
-Design a three-phase inverter for AC motor control, including space vector modulation techniques.
-
-
-## 📂 What’s Included in the Repo?
-Each experiment has its own folder (e.g., exp01_scr_vi_characteristics) with:
-1. **Simulation Files**:
-   - MATLAB/Simulink models (`.slx`)
-   - LTspice schematics (`.asc` — free, open-source alternative: [ltspice.com](https://www.analog.com/en/design-center/design-tools-and-calculators/ltspice-simulator.html))
-2. **Circuit Diagrams**: High-res PNG/SVG files for physical lab setup
-3. **Theory Briefs**: 1-page summaries of key concepts (e.g., SCR operation, PWM)
-4. **Sample Data**: Example measured waveforms/values for simulation vs. lab comparison
-
-
-## 🛠️ Prerequisites
-### Software
-- **Simulation**: MATLAB/Simulink (R2024a+) or LTspice (free)
-- **Reports**: LaTeX (Overleaf) or Markdown editor (VS Code + Markdown All in One)
-
-### Prerequisite Knowledge
-- Basic circuit theory (Ohm’s law, AC/DC circuits)
-- Introductory power electronics (optional — theory briefs are included for reference)
-
-
-## 🚀 How to Use
-1. **Clone the Repo**:
-   ```bash
-   git clone https://github.com/zakariyaat/Power-Electronics
-   ```
-2. **Navigate to an Experiment Folder**: e.g., `cd exp_01_scr_vi_characteristics`
-3. **Simulate First**: Run the Simulink/LTspice model to predict circuit behavior
-4. **Perform the Lab**: Use the circuit diagram and procedure to set up hardware
-5. **Document Results**: Fill the report template, compare simulation vs. measured data
-
-
-## 🤝 Contributing
-This repo is open for improvements (e.g., better simulation models, updated templates):
-1. Fork the repo
-2. Make changes in a new branch
-3. Submit a pull request with a clear description of updates
-
-
-## 🙏 Acknowledgments
-- Md. Safiqul Islam sir Assistant Professor, Hajee Mohammad Danesh Science and Technology University, Dinajpur
-- Reference Text: Power Electronics Devices, Circuits, and Applications by Muhammad H.Rashid
+The Zener diode voltage regulator was implemented successfully for variable load conditions. It was observed that the output voltage remained approximately constant within the specified operating range, verifying the voltage regulation property of the Zener diode.
